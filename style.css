@@ -1,0 +1,139 @@
+@font-face {
+  font-family: chillax;
+  src: url(./63cffc0a3942456e003bc265_Chillax-Regular.woff);
+}
+@font-face {
+  font-family: s;
+  src: url(./63cffc20aa8997095067596f_Satoshi-Light.woff);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: Satoshi, sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  width: 100%;
+  background-color: #121212;
+}
+main #div1, main #div2 {
+  min-width: 300px;
+  min-height: 300px;
+}
+main section {
+  display: flex;
+  flex-direction: column;
+}
+main nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  padding-bottom: 15px;
+  color: white;
+}
+main nav h1 {
+  font-size: 1.5rem;
+  font-weight: 200;
+}
+main nav img:hover {
+  cursor: pointer;
+}
+main #rnav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+main #rnav .b {
+  display: none;
+}
+main #rnav button {
+  background-color: #010101;
+  padding: 1rem 1.25rem;
+  border: none;
+  border-radius: 0.7rem;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  word-spacing: 0.2rem;
+}
+main #rnav i:hover {
+  cursor: pointer;
+}
+main #rnav button:hover {
+  cursor: pointer;
+}
+main #rnav #s {
+  background-color: #cebd63;
+  color: #1a1a1a;
+}
+main #rnav h1 {
+  font-size: 2rem;
+  font-weight: 100;
+}
+main img {
+  border-radius: 1.5rem;
+  width: 100%;
+}
+main #div2 {
+  background-color: #1E1E1E;
+  border-radius: 1rem;
+  gap: 3rem;
+  color: white;
+  padding: 10px 20px;
+  padding-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+main #div2 p:nth-child(1) {
+  font-size: 0.8rem;
+  opacity: 1;
+}
+main #div2 h1 {
+  text-transform: uppercase;
+  font-family: Chillax, sans-serif;
+  font-weight: 200;
+  font-size: 2.75rem;
+}
+@media (min-width: 900px) {
+  main #div2 h1 {
+    font-size: 3.5rem;
+  }
+}
+main #div2 p {
+  font-size: 1.2rem;
+  letter-spacing: 0.1rem;
+  font-weight: 100;
+  opacity: 0.6;
+  line-height: 2rem;
+  font-family: s;
+  padding: 10px;
+  padding-bottom: 2rem;
+}
+main #div2 button {
+  background-color: #010101;
+  padding: 1rem 1.25rem;
+  border: none;
+  border-radius: 0.7rem;
+  color: white;
+  text-transform: uppercase;
+  font-size: 2rem;
+  font-weight: 100;
+  border-radius: 50%;
+  padding: 5px 10px;
+  border: 0.1rem solid rgba(255, 255, 255, 0.5);
+}
+main #div2 #sp {
+  padding: 0px 10px;
+  word-spacing: 0.2rem;
+}/*# sourceMappingURL=style.css.map */

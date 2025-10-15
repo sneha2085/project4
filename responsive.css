@@ -1,0 +1,16 @@
+@media (min-width: 900px) {
+  main section {
+    flex-direction: row;
+    gap: 10px;
+  }
+  main section #div1, main section #div2 {
+    width: 50%;
+    justify-content: space-between;
+  }
+  main section #div1 #div2 h1, main section #div2 #div2 h1 {
+    font-size: 5rem;
+  }
+  main #rnav .b {
+    display: inline-block;
+  }
+}/*# sourceMappingURL=responsive.css.map */

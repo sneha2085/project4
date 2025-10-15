@@ -1,0 +1,27 @@
+@media (min-width:900px){
+    main{
+            section{
+            flex-direction: row;
+            gap: 10px;
+            #div1,#div2{
+                width: 50%;
+                justify-content: space-between;
+
+                #div2{
+                    h1{
+                        font-size: 5rem;
+                    }
+                }
+            }
+            
+            
+        }
+        
+                #rnav{
+                    .b{
+                        display: inline-block;
+                    }
+                }
+            
+    }
+}
